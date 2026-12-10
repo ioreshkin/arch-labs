@@ -1,0 +1,71 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="01-context" id="01-context">
+    <mxGraphModel dx="1493" dy="954" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1510" pageHeight="870" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="farmer" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;fontFamily=DejaVu Sans;fontColor=#173E5C;strokeColor=#173E5C;strokeWidth=2;fillColor=none;align=center;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;Фермер&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px&quot;&gt;[Person] SH-01&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="52" x="112" y="313" as="geometry" />
+        </mxCell>
+        <mxCell id="courier" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;fontFamily=DejaVu Sans;fontColor=#173E5C;strokeColor=#173E5C;strokeWidth=2;fillColor=none;align=center;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;Курьер&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px&quot;&gt;[Person] SH-03&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="52" x="112" y="481" as="geometry" />
+        </mxCell>
+        <mxCell id="moderator" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;fontFamily=DejaVu Sans;fontColor=#173E5C;strokeColor=#173E5C;strokeWidth=2;fillColor=none;align=center;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;Модератор&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px&quot;&gt;[Person] SH-04&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="52" x="112" y="649" as="geometry" />
+        </mxCell>
+        <mxCell id="buyer" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;fontFamily=DejaVu Sans;fontColor=#173E5C;strokeColor=#173E5C;strokeWidth=2;fillColor=none;align=center;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;Покупатель&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:15px&quot;&gt;[Person] SH-02&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="52" x="112" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="market" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#DFEDFC;strokeColor=#2166A2;fontColor=#153E60;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;Фермерская платформа&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[System]&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Каталог, заказы, оплата, подписки, доставка, отзывы и модерация&lt;/div&gt;" vertex="1">
+          <mxGeometry height="320" width="365" x="430" y="275" as="geometry" />
+        </mxCell>
+        <mxCell id="payment" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#EFF0F2;strokeColor=#777F86;fontColor=#343D45;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;Платёжная система&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[External System]&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;SH-05 | Принимает оплату и возвращает средства&lt;/div&gt;" vertex="1">
+          <mxGeometry height="180" width="300" x="970" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="farmer" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.33333;exitPerimeter=0;entryX=0.00000;entryY=0.34000;entryPerimeter=0;" target="market" value="Ведёт товары и заказы">
+          <mxGeometry relative="1" x="-0.0778" y="22" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="courier" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.33333;exitPerimeter=0;entryX=0.00000;entryY=0.59000;entryPerimeter=0;" target="market" value="Обновляет статус">
+          <mxGeometry relative="1" x="-0.2472" y="24" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="moderator" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.33333;exitPerimeter=0;entryX=0.00000;entryY=0.85000;entryPerimeter=0;" target="market" value="Модерирует">
+          <mxGeometry relative="1" x="-0.0636" y="19" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="buyer" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.33333;exitPerimeter=0;entryX=0.00000;entryY=0.12000;entryPerimeter=0;" target="market" value="Оформляет заказы">
+          <mxGeometry relative="1" x="-0.0875" y="32" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="buyer" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=0.50000;exitY=0.00000;exitPerimeter=0;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" target="payment" value="Вводит реквизиты карты">
+          <mxGeometry relative="1" x="-0.0113" y="18" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="138" y="106" />
+              <mxPoint x="1120" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="market" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.32000;exitPerimeter=0;entryX=0.00000;entryY=0.18000;entryPerimeter=0;" target="payment" value="Платёж / возврат">
+          <mxGeometry relative="1" x="-0.0256" y="17" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="payment" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=0.00000;exitY=0.77000;exitPerimeter=0;entryX=1.00000;entryY=0.65188;entryPerimeter=0;" target="market" value="Статус платежа">
+          <mxGeometry relative="1" x="0.0256" y="16" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

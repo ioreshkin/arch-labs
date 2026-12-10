@@ -1,0 +1,215 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="03-components-api" id="03-components-api">
+    <mxGraphModel dx="1776" dy="1134" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2120" pageHeight="1300" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#7E96AA;dashed=1;strokeWidth=1.5;connectable=0;" value="" vertex="1">
+          <mxGeometry height="970" width="1740" x="340" y="112" as="geometry" />
+        </mxCell>
+        <mxCell id="boundaryTitle0" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=17;fontColor=#7E96AA;fontStyle=1;" value="API [Container: API] Node.js / NestJS" vertex="1">
+          <mxGeometry height="30" width="1710" x="355" y="116" as="geometry" />
+        </mxCell>
+        <mxCell id="web" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#E7F1FB;strokeColor=#3C79AC;fontColor=#163D5A;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;Web SPA&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Container: SPA] React + Vite&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Запросы пользователей&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="240" x="20" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="worker" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#E7F1FB;strokeColor=#3C79AC;fontColor=#163D5A;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;Worker&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Container: Worker] Node.js&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Запросы фоновых заданий&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="240" x="20" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="payment" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#EFF0F2;strokeColor=#777F86;fontColor=#343D45;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;Платёжная система&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[External System]&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Платежи, возвраты и статусы&lt;/div&gt;" vertex="1">
+          <mxGeometry height="145" width="265" x="30" y="805" as="geometry" />
+        </mxCell>
+        <mxCell id="controllers" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;HttpControllers&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] NestJS Controller&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;REST для пользователей, worker и webhook&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="295" x="390" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="guard" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;AccessGuard&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] NestJS Guard&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Роли, доступ к данным и подпись webhook&lt;/div&gt;" vertex="1">
+          <mxGeometry height="110" width="295" x="390" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="catalog" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;CatalogService&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] TypeScript / NestJS&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;FR-01, FR-02, FR-08, FR-09, FR-10&lt;br&gt;Товары, продавцы, отзывы&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="310" x="875" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;DeliveryService&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] TypeScript / NestJS&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;FR-06, FR-07&lt;br&gt;Зоны и слоты&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="310" x="875" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="notification" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;NotificationService&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] TypeScript / NestJS&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;FR-12&lt;br&gt;Запись и выдача уведомлений&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="310" x="875" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="subscription" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;SubscriptionService&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] TypeScript / NestJS&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;FR-05&lt;br&gt;Подписки и предложения заказов&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="310" x="875" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="orders" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;OrderService&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] TypeScript / NestJS&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;FR-03, FR-04, FR-11&lt;br&gt;Заказы, резервы, оплата и статусы&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="310" x="875" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="rules" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;OrderRules&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] TypeScript&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;FR-03, FR-05, FR-11&lt;br&gt;Проверки доступности и статусов&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="270" x="1320" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="publisher" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;EventPublisher&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] TypeScript&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;FR-04, FR-11, FR-12&lt;br&gt;Задания по событиям заказа&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112" width="270" x="1320" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="client" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;PaymentClient&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] HTTP client&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;FR-04 | Оплата и возврат&lt;/div&gt;" vertex="1">
+          <mxGeometry height="105" width="270" x="1320" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="repo" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;Repositories&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] TypeORM&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Доступ к PostgreSQL&lt;br&gt;Транзакции, блокировки товаров и слотов; очередь заданий&lt;/div&gt;" vertex="1">
+          <mxGeometry height="810" width="270" x="1770" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#E7F1FB;strokeColor=#3C79AC;fontColor=#163D5A;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;spacingTop=12;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;База данных&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Container: Database] PostgreSQL&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Данные и очередь заданий&lt;/div&gt;" vertex="1">
+          <mxGeometry height="114" width="350" x="1695" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="web" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.50000;exitPerimeter=0;entryX=0.00000;entryY=0.23330;entryPerimeter=0;" target="controllers" value="Запросы UI&lt;br&gt;HTTPS/REST">
+          <mxGeometry relative="1" x="-0.042171" as="geometry">
+            <mxPoint x="-0.2589" y="0.1923" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="worker" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.63640;exitPerimeter=0;entryX=0.00000;entryY=0.46670;entryPerimeter=0;" target="controllers" value="Задания&lt;br&gt;HTTPS/REST">
+          <mxGeometry relative="1" x="-0.015388" as="geometry">
+            <mxPoint x="0.0002" y="-27.0045" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="payment" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=0.49810;exitY=0.00000;exitPerimeter=0;entryX=0.00000;entryY=0.83330;entryPerimeter=0;" target="controllers" value="Статус платежа&lt;br&gt;HTTPS/webhook">
+          <mxGeometry relative="1" x="-0.200787" as="geometry">
+            <mxPoint y="-24" as="offset" />
+            <Array as="points">
+              <mxPoint x="162" y="690" />
+              <mxPoint x="355" y="690" />
+              <mxPoint x="355" y="525" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="controllers" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=0.49150;exitY=0.00000;exitPerimeter=0;entryX=0.49150;entryY=1.00000;entryPerimeter=0;" target="guard" value="Проверяет доступ&lt;br&gt;in-process">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0.0075" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="controllers" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.10000;exitPerimeter=0;entryX=0.00000;entryY=0.49600;entryPerimeter=0;" target="catalog" value="Каталог&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="0.556136" as="geometry">
+            <mxPoint y="-28" as="offset" />
+            <Array as="points">
+              <mxPoint x="710" y="415" />
+              <mxPoint x="710" y="222" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="controllers" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.28670;exitPerimeter=0;entryX=0.00000;entryY=0.49600;entryPerimeter=0;" target="delivery" value="Зоны и слоты&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="0.294606" as="geometry">
+            <mxPoint y="-28" as="offset" />
+            <Array as="points">
+              <mxPoint x="734" y="443" />
+              <mxPoint x="734" y="392" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="controllers" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.47330;exitPerimeter=0;entryX=0.00000;entryY=0.49600;entryPerimeter=0;" target="notification" value="Уведомления&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="0.6797" y="22" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="758" y="471" />
+              <mxPoint x="758" y="562" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="controllers" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.66000;exitPerimeter=0;entryX=0.00000;entryY=0.49600;entryPerimeter=0;" target="subscription" value="Подписки&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="0.427896" as="geometry">
+            <mxPoint x="8" as="offset" />
+            <Array as="points">
+              <mxPoint x="782" y="499" />
+              <mxPoint x="782" y="732" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="controllers" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.84670;exitPerimeter=0;entryX=0.00000;entryY=0.49600;entryPerimeter=0;" target="orders" value="Заказы&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="0.656637" as="geometry">
+            <mxPoint x="-16" as="offset" />
+            <Array as="points">
+              <mxPoint x="806" y="527" />
+              <mxPoint x="806" y="902" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="catalog" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.49600;exitPerimeter=0;entryX=0.00000;entryY=0.07650;entryPerimeter=0;" target="repo" value="Товары, продавцы, отзывы&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="-0.025636" as="geometry">
+            <mxPoint x="-0.0016" y="-26.9829" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="delivery" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.49600;exitPerimeter=0;entryX=0.00000;entryY=0.28640;entryPerimeter=0;" target="repo" value="Зоны и слоты&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="-0.025639" as="geometry">
+            <mxPoint x="-0.0007" y="-26.9922" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="notification" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.49600;exitPerimeter=0;entryX=0.00000;entryY=0.49630;entryPerimeter=0;" target="repo" value="Уведомления&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="-0.025641" as="geometry">
+            <mxPoint x="0.0001" y="-27.0015" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="subscription" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.16000;exitPerimeter=0;entryX=0.00000;entryY=0.54690;entryPerimeter=0;" target="repo" value="Читает и пишет подписки&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="0.166668" as="geometry">
+            <mxPoint x="-0.0005" y="-22.9949" as="offset" />
+            <Array as="points">
+              <mxPoint x="1245" y="690" />
+              <mxPoint x="1245" y="603" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="subscription" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.53600;exitPerimeter=0;entryX=0.00000;entryY=0.85600;entryPerimeter=0;" target="rules" value="Проверки&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="0.007407" as="geometry">
+            <mxPoint y="-26" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="orders" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.20000;exitPerimeter=0;entryX=0.50000;entryY=1.00000;entryPerimeter=0;" target="rules" value="Правила заказа&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="0.431579" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1215" y="865" />
+              <mxPoint x="1215" y="778" />
+              <mxPoint x="1455" y="778" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" edge="1" parent="1" source="orders" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.48000;exitPerimeter=0;entryX=0.00000;entryY=0.80250;entryPerimeter=0;" target="repo" value="Заказы и резервы&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="0.703703" as="geometry">
+            <mxPoint x="0.0002" y="-3.0198" as="offset" />
+            <Array as="points">
+              <mxPoint x="1285" y="900" />
+              <mxPoint x="1285" y="810" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" edge="1" parent="1" source="orders" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.68000;exitPerimeter=0;entryX=0.00000;entryY=0.31250;entryPerimeter=0;" target="publisher" value="События&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="0.286486" as="geometry">
+            <mxPoint y="-25" as="offset" />
+            <Array as="points">
+              <mxPoint x="1248" y="925" />
+              <mxPoint x="1248" y="875" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" edge="1" parent="1" source="orders" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=0.50000;exitY=1.00000;exitPerimeter=0;entryX=0.00000;entryY=0.47620;entryPerimeter=0;" target="client" value="Платёж / возврат&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="0.15942" as="geometry">
+            <mxPoint x="0.0001" y="-20.0005" as="offset" />
+            <Array as="points">
+              <mxPoint x="1030" y="1020" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e18" edge="1" parent="1" source="publisher" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.49110;exitPerimeter=0;entryX=0.00000;entryY=0.90740;entryPerimeter=0;" target="repo" value="Сохраняет задания&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="0.000014" as="geometry">
+            <mxPoint x="-0.0012" y="-23.9986" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="repo" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=0.50000;exitY=1.00000;exitPerimeter=0;entryX=0.60000;entryY=0.00250;entryPerimeter=0;" target="db" value="Читает и пишет&lt;br&gt;SQL/TCP">
+          <mxGeometry relative="1" x="0.620812" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e20" edge="1" parent="1" source="client" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=0.50000;exitY=1.00000;exitPerimeter=0;entryX=0.49810;entryY=1.00000;entryPerimeter=0;" target="payment" value="Платёж и возврат&lt;br&gt;HTTPS/REST">
+          <mxGeometry relative="1" x="-0.086604" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="1455" y="1105" />
+              <mxPoint x="162" y="1105" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

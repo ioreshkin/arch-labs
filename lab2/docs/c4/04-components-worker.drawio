@@ -1,0 +1,119 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="04-components-worker" id="04-components-worker">
+    <mxGraphModel dx="1776" dy="1134" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="boundary0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#7E96AA;dashed=1;strokeWidth=1.5;connectable=0;" value="" vertex="1">
+          <mxGeometry height="805" width="1130" x="330" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="boundaryTitle0" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;fontFamily=DejaVu Sans;fontSize=17;fontColor=#7E96AA;fontStyle=1;" value="Worker [Container: Worker] Node.js / TypeScript" vertex="1">
+          <mxGeometry height="30" width="1100" x="345" y="119" as="geometry" />
+        </mxCell>
+        <mxCell id="db" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#E7F1FB;strokeColor=#3C79AC;fontColor=#163D5A;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;spacingTop=12;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;База данных&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Container: Database] PostgreSQL&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Очередь заданий&lt;/div&gt;" vertex="1">
+          <mxGeometry height="135" width="245" x="35" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="api" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#E7F1FB;strokeColor=#3C79AC;fontColor=#163D5A;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;API&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Container: API] NestJS&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Внутренние операции&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="235" x="1530" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="scheduler" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;Scheduler&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] Node.js timer&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;FR-03, FR-05 | Запуск периодических проверок&lt;/div&gt;" vertex="1">
+          <mxGeometry height="128" width="300" x="370" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="dispatcher" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;JobDispatcher&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] TypeScript&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Распределение заданий и повторы при ошибках&lt;/div&gt;" vertex="1">
+          <mxGeometry height="128" width="300" x="370" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="repo" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;JobRepository&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] node-postgres&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Захват, завершение, повтор заданий в очереди&lt;/div&gt;" vertex="1">
+          <mxGeometry height="128" width="300" x="370" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="notification" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;NotificationHandler&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] TypeScript&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;FR-12 | Запись уведомления о статусе&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="305" x="785" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="subscription" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;SubscriptionHandler&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] TypeScript&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;FR-05 | Проверка очередной поставки&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="305" x="785" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="maintenance" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;OrderTaskHandler&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] TypeScript&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;FR-03, FR-04 | Снятие резерва и возврат позднего платежа&lt;/div&gt;" vertex="1">
+          <mxGeometry height="128" width="305" x="785" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="client" parent="1" style="html=1;whiteSpace=wrap;rounded=0;fillColor=#F1F7FD;strokeColor=#6B97BD;fontColor=#17374F;fontFamily=DejaVu Sans;strokeWidth=1.5;align=center;verticalAlign=middle;spacing=8;" value="&lt;div style=&quot;font-size:20px&quot;&gt;&lt;b&gt;ApiClient&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;font-size:14px;margin:4px 0&quot;&gt;[Component] HTTP client&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Вызов внутренних операций API&lt;/div&gt;" vertex="1">
+          <mxGeometry height="150" width="235" x="1190" y="465" as="geometry" />
+        </mxCell>
+        <mxCell id="e0" edge="1" parent="1" source="scheduler" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=0.00000;exitY=0.50000;exitPerimeter=0;entryX=0.00000;entryY=0.39060;entryPerimeter=0;" target="repo" value="Ставит задания&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="-0.1691" y="-55" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="345" y="244" />
+              <mxPoint x="345" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="dispatcher" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=0.50000;exitY=1.00000;exitPerimeter=0;entryX=0.50000;entryY=0.00000;entryPerimeter=0;" target="repo" value="Берёт и завершает задания&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="-0.069767" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="repo" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=0.00000;exitY=0.62500;exitPerimeter=0;entryX=1.00000;entryY=0.51850;entryPerimeter=0;" target="db" value="Очередь заданий&lt;br&gt;SQL/TCP">
+          <mxGeometry relative="1" x="-0.0612" y="65" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="305" y="780" />
+              <mxPoint x="305" y="625" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="dispatcher" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.25000;exitPerimeter=0;entryX=0.00000;entryY=0.50400;entryPerimeter=0;" target="notification" value="Событие заказа&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="-0.230263" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="705" y="432" />
+              <mxPoint x="705" y="243" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="dispatcher" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.49220;exitPerimeter=0;entryX=0.00000;entryY=0.50400;entryPerimeter=0;" target="subscription" value="Поставка&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="-0.00869" as="geometry">
+            <mxPoint x="-0.0003" y="-25.0008" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="dispatcher" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.74220;exitPerimeter=0;entryX=0.00000;entryY=0.50780;entryPerimeter=0;" target="maintenance" value="Резерв / возврат&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="0.220779" as="geometry">
+            <mxPoint x="-6" as="offset" />
+            <Array as="points">
+              <mxPoint x="740" y="495" />
+              <mxPoint x="740" y="765" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="notification" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.50400;exitPerimeter=0;entryX=0.48940;entryY=0.00000;entryPerimeter=0;" target="client" value="Создаёт уведомление&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="-0.473684" as="geometry">
+            <mxPoint y="-29" as="offset" />
+            <Array as="points">
+              <mxPoint x="1305" y="243" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="subscription" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.50400;exitPerimeter=0;entryX=0.00000;entryY=0.32000;entryPerimeter=0;" target="client" value="Подписки&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="-0.466667" as="geometry">
+            <mxPoint x="10" y="-25" as="offset" />
+            <Array as="points">
+              <mxPoint x="1130" y="463" />
+              <mxPoint x="1130" y="513" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="maintenance" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=15;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.50780;exitPerimeter=0;entryX=0.48940;entryY=1.00000;entryPerimeter=0;" target="client" value="Истечение / возврат&lt;br&gt;in-process">
+          <mxGeometry relative="1" x="-0.397261" as="geometry">
+            <mxPoint x="0.0002" y="-27.9992" as="offset" />
+            <Array as="points">
+              <mxPoint x="1305" y="765" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="client" style="endArrow=open;endSize=12;dashed=1;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=none;strokeColor=#425565;strokeWidth=1.6;fontColor=#203847;fontSize=14;fontFamily=DejaVu Sans;labelBackgroundColor=#FFFFFF;exitX=1.00000;exitY=0.50000;exitPerimeter=0;entryX=0.00000;entryY=0.35710;entryPerimeter=0;" target="api" value="Вызов API&lt;br&gt;HTTPS/REST">
+          <mxGeometry relative="1" x="-0.009542" as="geometry">
+            <mxPoint x="-0.0017" y="-29.997" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
